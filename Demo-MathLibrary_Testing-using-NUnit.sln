@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo-MathLibrary_Testing-using-NUnit", "Demo-MathLibrary_Testing-using-NUnit.csproj", "{C142C938-EF23-471E-B4EA-8E336A1CD8B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathLibrary.Tests", "..\MathLibrary.Tests\MathLibrary.Tests.csproj", "{97220319-A29D-43E0-BE5D-3A547A2413FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C142C938-EF23-471E-B4EA-8E336A1CD8B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C142C938-EF23-471E-B4EA-8E336A1CD8B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C142C938-EF23-471E-B4EA-8E336A1CD8B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C142C938-EF23-471E-B4EA-8E336A1CD8B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97220319-A29D-43E0-BE5D-3A547A2413FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97220319-A29D-43E0-BE5D-3A547A2413FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97220319-A29D-43E0-BE5D-3A547A2413FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97220319-A29D-43E0-BE5D-3A547A2413FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB54B81D-AAED-49F8-804D-9533CE0D6BF3}
+	EndGlobalSection
+EndGlobal
